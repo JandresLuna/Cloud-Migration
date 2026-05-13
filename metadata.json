@@ -1,0 +1,8 @@
+{
+  "name": "Cloud Migration Exhibition",
+  "description": "Una exhibición académica interactiva sobre Estrategia de Migración y Modernización Cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

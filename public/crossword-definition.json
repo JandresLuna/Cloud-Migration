@@ -1,0 +1,109 @@
+{
+  "width": 15,
+  "height": 10,
+  "acrossClues": [
+    {
+      "x": 0,
+      "y": 0,
+      "clue": "1. Modelo tecnológico que permite acceder a servidores y servicios a través de internet (5)"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "clue": "2. Sistema antiguo que sigue siendo utilizado por una empresa (6)"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "clue": "3. Proceso de rediseñar aplicaciones para arquitectura cloud-native (8)"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "clue": "4. Arquitectura donde una aplicación se divide en servicios pequeños e independientes (14)"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "clue": "5. Computador empresarial de alta capacidad usado por grandes organizaciones (9)"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "clue": "6. Plataforma utilizada para orquestación de contenedores (10)"
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "clue": "7. Proceso de desplegar aplicaciones en producción (10)"
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "clue": "8. Proceso de mover aplicaciones y datos hacia la nube (9)"
+    }
+  ],
+  "downClues": [],
+  "entries": [
+    {
+      "number": 1,
+      "across": true,
+      "clue": "Modelo tecnológico que permite acceder a servidores y servicios a través de internet",
+      "answer": "CLOUD",
+      "position": { "x": 0, "y": 0 }
+    },
+    {
+      "number": 2,
+      "across": true,
+      "clue": "Sistema antiguo que sigue siendo utilizado por una empresa",
+      "answer": "LEGACY",
+      "position": { "x": 0, "y": 1 }
+    },
+    {
+      "number": 3,
+      "across": true,
+      "clue": "Proceso de rediseñar aplicaciones para arquitectura cloud-native",
+      "answer": "REFACTOR",
+      "position": { "x": 0, "y": 2 }
+    },
+    {
+      "number": 4,
+      "across": true,
+      "clue": "Arquitectura donde una aplicación se divide en servicios pequeños e independientes",
+      "answer": "MICROSERVICIOS",
+      "position": { "x": 0, "y": 3 }
+    },
+    {
+      "number": 5,
+      "across": true,
+      "clue": "Computador empresarial de alta capacidad usado por grandes organizaciones",
+      "answer": "MAINFRAME",
+      "position": { "x": 0, "y": 4 }
+    },
+    {
+      "number": 6,
+      "across": true,
+      "clue": "Plataforma utilizada para orquestación de contenedores",
+      "answer": "KUBERNETES",
+      "position": { "x": 0, "y": 5 }
+    },
+    {
+      "number": 7,
+      "across": true,
+      "clue": "Proceso de desplegar aplicaciones en producción",
+      "answer": "DEPLOYMENT",
+      "position": { "x": 0, "y": 6 }
+    },
+    {
+      "number": 8,
+      "across": true,
+      "clue": "Proceso de mover aplicaciones y datos hacia la nube",
+      "answer": "MIGRATION",
+      "position": { "x": 0, "y": 7 }
+    }
+  ],
+  "document": {
+    "mimetype": "application/vnd.js-crossword",
+    "version": "1.0"
+  }
+}
