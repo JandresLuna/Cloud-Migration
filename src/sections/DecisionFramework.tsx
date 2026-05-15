@@ -5,37 +5,37 @@ import { Modal } from '../components/Modal';
 import Markdown from 'react-markdown';
 
 const decisionCards = [
-  { 
-    title: "Modernización", 
-    desc: "Replatform / Refactor", 
+  {
+    title: "Modernización",
+    desc: "Replatform / Refactor",
     use: "Cuando la app es el núcleo del negocio.",
     benefit: "Máxima escalabilidad",
     details: "Esta es la ruta para aplicaciones que diferencian a la empresa del mercado. Implica invertir en arquitectura Cloud-Native para lograr agilidad extrema.",
-    image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop'
+    image: 'https://www.questionpro.com/blog/wp-content/uploads/2024/04/2710-Portada-arbol-de-decision.jpg'
   },
-  { 
-    title: "Costo Eficiencia", 
-    desc: "Repurchase / SaaS", 
+  {
+    title: "Costo Eficiencia",
+    desc: "Repurchase / SaaS",
     use: "Cuando existen soluciones de mercado superiores.",
     benefit: "Menor mantenimiento",
     details: "Si la aplicación no es núcleo, delega la complejidad a un tercero (Salesforce, ServiceNow) y enfoca a tu equipo en lo que sí genera valor diferencial.",
-    image: 'https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=800&auto=format&fit=crop'
+    image: 'https://www.datocms-assets.com/50397/1712831666-reducircostos.webp?auto=format'
   },
-  { 
-    title: "Velocidad", 
-    desc: "Rehost / Relocate", 
+  {
+    title: "Velocidad",
+    desc: "Rehost / Relocate",
     use: "Cierre de datacenters urgente.",
     benefit: "Migración rápida",
     details: "La prioridad aquí es el tiempo. Se mueve la carga a la nube con cambios mínimos para salir de infraestructuras obsoletas o contratos de leasing por expirar.",
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop'
+    image: 'https://storage.googleapis.com/medium-feed.appspot.com/images%2F9353691196%2Fbd4fa633ed683-Metricas-de-teste-de-software-definidas-com-tipos-e-exemplos.jpg'
   },
-  { 
-    title: "Seguridad", 
-    desc: "Retain", 
+  {
+    title: "Seguridad",
+    desc: "Retain",
     use: "Cumplimiento legal o Air-gapped apps.",
     benefit: "Máximo control",
     details: "Algunas cargas simplemente no deben ir a la nube pública todavía por regulaciones de soberanía o latencias físicas extremas que requieren cómputo local.",
-    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=800&auto=format&fit=crop'
+    image: 'https://static.vecteezy.com/system/resources/previews/027/875/834/original/software-security-concept-flat-illustration-vector.jpg'
   },
 ];
 
@@ -100,7 +100,7 @@ export function DecisionFramework() {
                   <span className="text-[10px] font-mono text-slate-400">{item.val}</span>
                 </div>
                 <div className="h-4 bg-slate-100 rounded-full overflow-hidden p-1">
-                  <motion.div 
+                  <motion.div
                     initial={{ width: 0 }}
                     whileInView={{ width: `${item.score}%` }}
                     transition={{ duration: 1, delay: i * 0.1 }}
@@ -117,7 +117,7 @@ export function DecisionFramework() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {decisionCards.map((card, i) => (
-            <motion.div 
+            <motion.div
               key={i}
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -140,15 +140,15 @@ export function DecisionFramework() {
         </div>
       </div>
 
-      <Modal 
-        isOpen={!!selectedCard} 
-        onClose={() => setSelectedCard(null)} 
+      <Modal
+        isOpen={!!selectedCard}
+        onClose={() => setSelectedCard(null)}
         title={`Pilar de Decisión: ${selectedCard?.title}`}
       >
         <div className="space-y-8">
           <div className="aspect-video w-full rounded-[2rem] overflow-hidden shadow-2xl">
-            <img 
-              src={selectedCard?.image} 
+            <img
+              src={selectedCard?.image}
               alt={selectedCard?.title}
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
@@ -156,12 +156,12 @@ export function DecisionFramework() {
           </div>
 
           <div className="p-8 bg-blue-50/30 rounded-[2.5rem] border border-blue-100">
-             <div className="flex items-center gap-4 mb-4">
-                <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center">
-                  <TrendingUp size={20} />
-                </div>
-                <h4 className="text-sm font-black uppercase tracking-widest text-slate-900">Justificación Técnica</h4>
-             </div>
+            <div className="flex items-center gap-4 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center">
+                <TrendingUp size={20} />
+              </div>
+              <h4 className="text-sm font-black uppercase tracking-widest text-slate-900">Justificación Técnica</h4>
+            </div>
             <p className="text-slate-700 text-lg leading-relaxed font-light italic">
               "{selectedCard?.details}"
             </p>
@@ -171,7 +171,7 @@ export function DecisionFramework() {
             <div className="flex items-center justify-between">
               <h4 className="text-sm font-black uppercase tracking-widest text-slate-900">Análisis Gemini AI</h4>
               {!aiAnalysis && !isAiLoading && (
-                <button 
+                <button
                   onClick={() => selectedCard && getAiAnalysis(selectedCard)}
                   className="flex items-center gap-2 px-6 py-3 bg-blue-600 text-white rounded-full text-xs font-black uppercase tracking-widest shadow-xl shadow-blue-200"
                 >
@@ -181,12 +181,12 @@ export function DecisionFramework() {
             </div>
 
             {isAiLoading ? (
-               <div className="flex flex-col items-center justify-center py-12 gap-4 text-blue-600">
+              <div className="flex flex-col items-center justify-center py-12 gap-4 text-blue-600">
                 <Loader2 size={40} className="animate-spin" />
                 <p className="text-[10px] font-mono uppercase tracking-[0.3em] font-bold">Gemini calculando matrices...</p>
               </div>
             ) : aiAnalysis ? (
-              <motion.div 
+              <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 className="markdown-body p-10 bg-blue-50/50 rounded-[3rem] border border-blue-100/50 text-slate-700 prose prose-slate max-w-none shadow-inner"

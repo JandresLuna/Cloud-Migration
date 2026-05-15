@@ -5,47 +5,47 @@ import { Modal } from '../components/Modal';
 import Markdown from 'react-markdown';
 
 const phases = [
-  { 
-    id: '01', 
-    title: 'Discovery', 
-    time: 'Día 1-15', 
-    icon: <Users />, 
+  {
+    id: '01',
+    title: 'Discovery',
+    time: 'Día 1-15',
+    icon: <Users />,
     color: 'bg-slate-100',
     desc: 'Inventario de apps, evaluación de dependencias y skill gap analysis.',
     details: 'En esta etapa se realiza un relevamiento exhaustivo de todas las aplicaciones del ecosistema. Se identifican dependencias críticas, obsolescencia tecnológica y el nivel de capacitación del equipo técnico para afrontar el cambio hacia Cloud-Native.',
-    image: 'https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?q=80&w=800&auto=format&fit=crop'
+    image: 'https://solutyics.com/wp-content/uploads/2023/12/feature-image-01-2048x1195.jpg'
   },
-  { 
-    id: '02', 
-    title: 'Foundation', 
-    time: 'Día 16-45', 
-    icon: <ShieldCheck />, 
+  {
+    id: '02',
+    title: 'Foundation',
+    time: 'Día 16-45',
+    icon: <ShieldCheck />,
     color: 'bg-blue-50',
     desc: 'Configuración de Landing Zone, IAM, Redes y Seguridad (Landing Zone).',
     details: 'Construcción del cimiento digital. Se implementa la Landing Zone automatizada (IaC), se definen políticas de gobernanza multicuenta, jerarquías de IAM y la conectividad híbrida (VPN/DirectConnect) para asegurar un entorno productivo blindado.',
-    image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop'
+    image: 'https://arnav.au/wp-content/uploads/2025/05/ChatGPT-Image-May-8-2025-at-09_23_14-AM.png'
   },
-  { 
-    id: '03', 
-    title: 'Migration', 
-    time: 'Día 46-75', 
-    icon: <Rocket />, 
-    color: 'bg-blue-600', 
+  {
+    id: '03',
+    title: 'Migration',
+    time: 'Día 46-75',
+    icon: <Rocket />,
+    color: 'bg-blue-600',
     textColor: 'text-white',
     desc: 'Migración de Quick Wins y primeras cargas de producción (Wave 1).',
     details: 'Ejecución de la primera ola migratoria. Se priorizan los "Quick Wins" para demostrar valor rápido. Se aplican estrategias de Rehost y Replatform asistidas por herramientas de automatización, validando la integridad de datos en cada paso.',
-    image: 'https://images.unsplash.com/photo-1517976487492-5750f3195933?q=80&w=800&auto=format&fit=crop'
+    image: 'https://www.rishabhsoft.com/wp-content/uploads/2025/11/Banner-Image.jpg'
   },
-  { 
-    id: '04', 
-    title: 'Optimization', 
-    time: 'Día 76-90', 
-    icon: <Zap />, 
+  {
+    id: '04',
+    title: 'Optimization',
+    time: 'Día 76-90',
+    icon: <Zap />,
     color: 'bg-cyan-500',
     textColor: 'text-white',
     desc: 'Refactorización de apps críticas y optimización de costos fina.',
     details: 'Evolución hacia la eficiencia total. Se abordan las aplicaciones que requieren Refactor (Serverless/Microservicios). Se implementan mecanismos de FinOps para optimizar el gasto y se escala el modelo DevOps a toda la organización.',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop'
+    image: 'https://softjourn.com/media/ArticlesMN/finopsarticle/graphics-for-finops-article/fin-ops-article-image-03.png'
   },
 ];
 
@@ -95,7 +95,7 @@ export function Roadmap() {
       <div className="relative">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 xl:gap-12">
           {phases.map((phase, i) => (
-            <motion.div 
+            <motion.div
               key={phase.id}
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -108,11 +108,11 @@ export function Roadmap() {
                   <div className={`w-24 h-24 lg:w-32 lg:h-32 rounded-3xl flex items-center justify-center shrink-0 shadow-inner ${phase.color} ${phase.textColor || 'text-blue-600'}`}>
                     <div className="scale-125 md:scale-150">{phase.icon}</div>
                   </div>
-                  
+
                   <div className="flex-1 text-center md:text-left">
                     <div className="flex items-center justify-center md:justify-start gap-4 mb-2">
-                       <span className="font-mono text-xs font-black text-blue-600 uppercase tracking-widest">{phase.time}</span>
-                       <div className="h-px flex-1 bg-slate-100" />
+                      <span className="font-mono text-xs font-black text-blue-600 uppercase tracking-widest">{phase.time}</span>
+                      <div className="h-px flex-1 bg-slate-100" />
                     </div>
                     <h3 className="text-3xl lg:text-4xl font-black mb-4 uppercase tracking-tighter text-slate-900 group-hover:text-blue-600 transition-colors">{phase.title}</h3>
                     <p className="text-sm font-light text-slate-500 leading-relaxed line-clamp-2">
@@ -131,15 +131,15 @@ export function Roadmap() {
       </div>
 
       {/* AI Roadmap Modal */}
-      <Modal 
-        isOpen={!!selectedPhase} 
-        onClose={() => setSelectedPhase(null)} 
+      <Modal
+        isOpen={!!selectedPhase}
+        onClose={() => setSelectedPhase(null)}
         title={`Fase ${selectedPhase?.id}: ${selectedPhase?.title}`}
       >
         <div className="space-y-8">
           <div className="aspect-video w-full rounded-[2rem] overflow-hidden shadow-2xl">
-            <img 
-              src={selectedPhase?.image} 
+            <img
+              src={selectedPhase?.image}
               alt={selectedPhase?.title}
               className="w-full h-full object-cover"
               referrerPolicy="strict-origin-when-cross-origin"
@@ -159,7 +159,7 @@ export function Roadmap() {
             <div className="flex items-center justify-between">
               <h4 className="text-sm font-black uppercase tracking-widest text-slate-900">Análisis Predictivo</h4>
               {!aiAnalysis && !isAiLoading && (
-                <button 
+                <button
                   onClick={() => selectedPhase && getAiAnalysis(selectedPhase)}
                   className="flex items-center gap-2 px-6 py-3 bg-blue-600 text-white rounded-full text-xs font-black uppercase tracking-widest hover:bg-black transition-colors shadow-xl shadow-blue-200 animate-pulse"
                 >
@@ -174,7 +174,7 @@ export function Roadmap() {
                 <p className="text-[10px] font-mono uppercase tracking-[0.3em] font-bold">Procesando con Gemini AI...</p>
               </div>
             ) : aiAnalysis ? (
-              <motion.div 
+              <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 className="markdown-body p-10 bg-blue-50/50 rounded-[3rem] border border-blue-100/50 text-slate-700 prose prose-slate prose-lg max-w-none shadow-inner"
@@ -192,7 +192,7 @@ export function Roadmap() {
 
       <div className="bg-slate-900 p-12 lg:p-20 rounded-[4rem] text-center relative overflow-hidden text-white mt-12 shadow-2xl">
         <div className="absolute top-0 right-0 p-12 opacity-10 text-white rotate-12 scale-150">
-           <Target size={200} />
+          <Target size={200} />
         </div>
         <div className="relative z-10">
           <h3 className="text-4xl lg:text-6xl font-black uppercase tracking-tighter mb-8 bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Meta Final: Cloud Native</h3>
